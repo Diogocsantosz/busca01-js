@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><Busca class="01"></Busca></title>
+    <script>
+        function busca_linear(lista, valor) {
+            for (let i = 0; i < lista.length; i++) {
+                if (lista[i] == valor) {
+                    return i;
+                }
+            }
+            return -1;
+        }
+        numeros = [3, 5, 8, 10, 12, 15, 21, 32, 45, 51, 62];
+        posicao = busca_linear(numeros, 10);
+        if (posicao != -1)
+            console.log("Valor encontrado na posição " + posicao);
+        else
+            console.log("Valor não encontrado no vetor");
+    </script>
+</head>
+
+<body>
+
+</body>
+</html>
